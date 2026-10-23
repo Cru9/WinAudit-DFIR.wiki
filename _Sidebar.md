@@ -8,6 +8,7 @@
 * [[🚀 5. StartupSentry (Persistencia)|05-StartupSentry-Triage-de-Persistencia]]
 * [[⚖️ 6. Metodología & Cadena de Custodia|06-Metodologia-Forense-y-Cadena-de-Custodia]]
 * [[❓ 7. FAQ & Troubleshooting|07-Preguntas-Frecuentes-y-Troubleshooting]]
+* [[💾 8. UsbSentry (Almacenamiento & BadUSB)|08-UsbSentry-Forense-de-Dispositivos-USB]]
 
 ---
 
@@ -19,5 +20,5 @@
 
 ---
 <div align="center">
-  <small>WinAudit-DFIR v1.2.1<br>Desarrollado por <b>Cru9</b></small>
+  <small>WinAudit-DFIR v2.0.0<br>Desarrollado por <b>Cru9</b></small>
 </div>
